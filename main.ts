@@ -5,7 +5,7 @@
 // 15..34 chars, shaped CC + two check digits + alphanumerics, and the
 // rearranged number (first four chars moved to the end, A-Z as 10-35)
 // is 1 mod 97.  The remainder is folded digit by digit, so no big
-// integers and no per-line string churn.
+// integers and no per-line string churn, even on a million lines.
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
